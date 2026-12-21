@@ -1,10 +1,3 @@
-# guidonian glove wireless - info for ADC
-- Sending all analog and all digital inputs as OSC bundle to port 5000
-- Analog inputs are mapped to binary in Max
-- See max patch for mapping inputs to areas on hand
-- There is no input yet for A0 and A1. But this will be solved with circuit wiring, so it should not impact software routing
-  
-
 # guidonian_hand seminar description
 
 INTER seminar, WiSe26/27
